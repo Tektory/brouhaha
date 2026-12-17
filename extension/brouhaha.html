@@ -1,0 +1,64 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Brouhaha</title>
+    <link rel="icon" href="icon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="brouhaha.js"></script>
+  </head>
+  <body hidden>
+    <header>
+      <img src="icon.svg" alt="" />
+      <div class="title">
+        <h1>Brouhaha</h1>
+        <p data-i18n="tagline"></p>
+      </div>
+      <p id="murmure" role="status"></p>
+      <a class="icon" data-icon="settings" href="settings.html" target="_blank" data-i18n-title="settings"></a>
+    </header>
+
+    <section>
+      <h2 id="current" data-i18n="meetingTitle"></h2>
+      <p id="keepOpen" class="notice" data-i18n="keepOpen" hidden></p>
+      <div class="block">
+        <div id="startRow" class="row" hidden>
+          <div class="wide">
+            <h3 id="meeting"></h3>
+            <p id="reminder" data-i18n="reminder"></p>
+            <div id="notify" hidden>
+              <p data-i18n="notify"></p>
+              <blockquote id="message"></blockquote>
+              <button id="copy" data-icon="copy" data-i18n="copy"></button>
+              <label>
+                <input id="consent" type="checkbox" />
+                <span data-i18n="consent"></span>
+              </label>
+            </div>
+          </div>
+          <button id="start" class="primary" data-icon="start" data-i18n="start"></button>
+        </div>
+        <div id="live" class="row" hidden>
+          <svg id="wave" viewBox="0 0 128 128" aria-hidden="true">
+            <image href="icon.svg" width="128" height="128" />
+            <circle r="5" />
+          </svg>
+          <div class="wide">
+            <h3 id="name"></h3>
+            <p id="details"></p>
+          </div>
+          <button id="follow" class="icon" data-icon="show" data-i18n-title="showLive"></button>
+          <button id="rename" class="icon" data-icon="rename" data-i18n-title="rename"></button>
+          <button id="stop" class="primary" data-icon="stop" data-i18n="stop"></button>
+        </div>
+        <p id="status" role="status"></p>
+      </div>
+    </section>
+
+    <section>
+      <h2 data-i18n="transcriptions"></h2>
+      <div id="list" class="block"></div>
+    </section>
+  </body>
+</html>

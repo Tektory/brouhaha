@@ -1,0 +1,8 @@
+node_modules/
+dist/
+extension/lib/
+livekit-client.umd.js
+*.xpi
+*.wav
+*.onnx
+venv/

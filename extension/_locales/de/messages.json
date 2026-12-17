@@ -1,0 +1,311 @@
+{
+  "language": {
+    "message": "de"
+  },
+  "description": {
+    "message": "Ihre Besprechungen in La Suite Meet, Google Meet und Jitsi Meet, lokal von Murmure transkribiert."
+  },
+  "meeting": {
+    "message": "Besprechung $1"
+  },
+  "guestName": {
+    "message": "Transkription ($1)"
+  },
+  "copy": {
+    "message": "Kopieren"
+  },
+  "copied": {
+    "message": "Kopiert"
+  },
+  "rename": {
+    "message": "Umbenennen"
+  },
+  "newName": {
+    "message": "Neuer Name"
+  },
+  "download": {
+    "message": "Herunterladen"
+  },
+  "showLive": {
+    "message": "Live-Text anzeigen"
+  },
+  "showLiveButton": {
+    "message": "die Schaltfläche Live-Text anzeigen"
+  },
+  "stop": {
+    "message": "Beenden"
+  },
+  "speaker": {
+    "message": "$1:"
+  },
+  "messageLaSuite": {
+    "message": "Hallo, ich transkribiere diese Besprechung im Auftrag von $1. Die Transkription erfolgt auf dem Computer dieser Person mit der freien Software Murmure. Der Ton wird weder gespeichert noch an einen externen Transkriptionsdienst gesendet. Mehr über Murmure: $2"
+  },
+  "messageTab": {
+    "message": "Hallo, ich transkribiere diese Besprechung. Die Transkription erfolgt auf meinem Computer mit der freien Software Murmure ($1). Der Ton wird weder gespeichert noch an einen externen Transkriptionsdienst gesendet."
+  },
+  "reminder": {
+    "message": "Informieren Sie die Teilnehmenden und holen Sie ihr Einverständnis ein. Im Chat wird eine Nachricht gepostet."
+  },
+  "notify": {
+    "message": "Brouhaha erscheint nicht in der Besprechung: Sie müssen die Teilnehmenden selbst informieren. Nachricht zum Einfügen in den Chat:"
+  },
+  "consent": {
+    "message": "Ich habe die Teilnehmenden informiert und ihr Einverständnis eingeholt"
+  },
+  "tagline": {
+    "message": "Ihre Besprechungen, transkribiert von Murmure"
+  },
+  "settings": {
+    "message": "Einstellungen"
+  },
+  "meetingTitle": {
+    "message": "Besprechung"
+  },
+  "conversationInProgress": {
+    "message": "Laufendes Gespräch"
+  },
+  "start": {
+    "message": "Starten"
+  },
+  "transcriptions": {
+    "message": "Transkriptionen"
+  },
+  "keepOpen": {
+    "message": "Lassen Sie diesen Tab und Murmure bis zum Ende der Transkription geöffnet."
+  },
+  "instructions": {
+    "message": "Die Transkription in Echtzeit zeigen Sie an mit "
+  },
+  "murmureReady": {
+    "message": "Murmure ist bereit"
+  },
+  "murmureNotResponding": {
+    "message": "Murmure antwortet nicht"
+  },
+  "toTranscribe_one": {
+    "message": "$1 Abschnitt zu transkribieren"
+  },
+  "toTranscribe_other": {
+    "message": "$1 Abschnitte zu transkribieren"
+  },
+  "since": {
+    "message": "$1, seit $2"
+  },
+  "showName": {
+    "message": "„$1“ anzeigen"
+  },
+  "downloadName": {
+    "message": "„$1“ herunterladen"
+  },
+  "deleteName": {
+    "message": "„$1“ löschen"
+  },
+  "confirmDelete": {
+    "message": "„$1“ löschen?"
+  },
+  "noTranscriptions": {
+    "message": "Keine Transkriptionen."
+  },
+  "saveFailed": {
+    "message": "Speichern nicht möglich: Laden Sie den Text vor dem Schließen herunter."
+  },
+  "alreadyInProgress": {
+    "message": "In einem anderen Tab läuft bereits eine Transkription."
+  },
+  "openMurmure": {
+    "message": "Öffnen Sie Murmure und aktivieren Sie Erweiterungen > Lokale API, oder prüfen Sie den Port in den Einstellungen."
+  },
+  "murmureNoLongerResponding": {
+    "message": "Murmure antwortet nicht mehr. Die Transkription wird fortgesetzt, sobald es wieder verfügbar ist."
+  },
+  "waitingRoom": {
+    "message": "Im Warteraum: Lassen Sie „$1“ in der Besprechung zu."
+  },
+  "connectingTab": {
+    "message": "Verbindung zum Tab der Besprechung…"
+  },
+  "joiningMeeting": {
+    "message": "Besprechung wird betreten…"
+  },
+  "stoppedBeforeStart": {
+    "message": "Transkription vor dem Start beendet."
+  },
+  "finished": {
+    "message": "Transkription beendet."
+  },
+  "lastSegments": {
+    "message": "$1 Letzte Abschnitte werden verarbeitet…"
+  },
+  "howToTranscribe": {
+    "message": "Zum Transkribieren öffnen Sie eine Meet-Besprechung, klicken Sie auf das Brouhaha-Symbol und dann auf Transkription starten."
+  },
+  "startTranscription": {
+    "message": "Transkription starten"
+  },
+  "starting": {
+    "message": "Wird gestartet…"
+  },
+  "noMeeting": {
+    "message": "Keine Besprechung in diesem Tab"
+  },
+  "openBrouhaha": {
+    "message": "Brouhaha öffnen"
+  },
+  "configure": {
+    "message": "Einrichten"
+  },
+  "settingsTitle": {
+    "message": "Brouhaha-Einstellungen"
+  },
+  "welcome": {
+    "message": "Einmalig vor der ersten Transkription auszufüllen."
+  },
+  "yourName": {
+    "message": "Ihr Name"
+  },
+  "displayedName": {
+    "message": "Ihr Name wird angezeigt als $1"
+  },
+  "murmurePort": {
+    "message": "Port der lokalen API von Murmure"
+  },
+  "portHint": {
+    "message": "In Murmure: Erweiterungen > Lokale API"
+  },
+  "credits": {
+    "message": "Danksagung"
+  },
+  "murmureCredits": {
+    "message": "Die Transkription erfolgt mit Murmure, freier Software von @Kieirra."
+  },
+  "murmureGithub": {
+    "message": "Murmure auf GitHub"
+  },
+  "downloadMurmure": {
+    "message": "Murmure herunterladen"
+  },
+  "license": {
+    "message": "Brouhaha ist freie Software, veröffentlicht unter der MIT-Lizenz."
+  },
+  "sourceCode": {
+    "message": "Quellcode auf GitHub"
+  },
+  "support": {
+    "message": "Unterstützen Sie mich"
+  },
+  "test": {
+    "message": "Testen"
+  },
+  "deleteAfterDays": {
+    "message": "Transkriptionen löschen nach (Tagen)"
+  },
+  "never": {
+    "message": "0: nie"
+  },
+  "deleteAll": {
+    "message": "Alle löschen"
+  },
+  "save": {
+    "message": "Speichern"
+  },
+  "murmureResponding": {
+    "message": "Murmure antwortet."
+  },
+  "murmureNotOnPort": {
+    "message": "Murmure antwortet nicht auf diesem Port."
+  },
+  "nothingToDelete": {
+    "message": "Keine Transkriptionen zum Löschen."
+  },
+  "confirmDeleteAll_one": {
+    "message": "$1 Transkription endgültig löschen?"
+  },
+  "confirmDeleteAll_other": {
+    "message": "$1 Transkriptionen endgültig löschen?"
+  },
+  "deleted_one": {
+    "message": "$1 Transkription gelöscht."
+  },
+  "deleted_other": {
+    "message": "$1 Transkriptionen gelöscht."
+  },
+  "settingsSaved": {
+    "message": "Einstellungen gespeichert."
+  },
+  "transcription": {
+    "message": "Transkription"
+  },
+  "live": {
+    "message": "Transkription läuft, live angezeigt."
+  },
+  "noLongerExists": {
+    "message": "Diese Transkription existiert nicht mehr."
+  },
+  "date": {
+    "message": "Datum"
+  },
+  "platform": {
+    "message": "Plattform"
+  },
+  "participants": {
+    "message": "Teilnehmende"
+  },
+  "field": {
+    "message": "$1: $2"
+  },
+  "when": {
+    "message": "$1, $2 bis $3"
+  },
+  "whenInProgress": {
+    "message": "$1, $2"
+  },
+  "notProofread": {
+    "message": "Automatische Transkription durch Murmure, nicht korrekturgelesen."
+  },
+  "notTranscribed": {
+    "message": "[nicht transkribiert]"
+  },
+  "participant": {
+    "message": "Teilnehmer"
+  },
+  "someone": {
+    "message": "Jemand"
+  },
+  "meetError": {
+    "message": "Meet hat mit Fehler $1 geantwortet."
+  },
+  "hostDenied": {
+    "message": "Der Gastgeber hat den Zutritt verweigert."
+  },
+  "stopped": {
+    "message": "Beendet."
+  },
+  "connectionEnded": {
+    "message": "Die Verbindung zur Besprechung wurde beendet."
+  },
+  "everyoneLeft": {
+    "message": "Alle Teilnehmenden haben die Besprechung verlassen."
+  },
+  "youLeft": {
+    "message": "Sie haben die Besprechung verlassen."
+  },
+  "meetingTabClosed": {
+    "message": "Der Tab der Besprechung wurde geschlossen."
+  },
+  "reloadTab": {
+    "message": "Laden Sie den Tab der Besprechung neu und treten Sie dem Anruf bei. Nur einmal nach der Freigabe nötig."
+  },
+  "tabClosed": {
+    "message": "Der Tab der Besprechung wurde geschlossen oder neu geladen."
+  },
+  "callEnded": {
+    "message": "Der Anruf ist beendet."
+  },
+  "joinCallFirst": {
+    "message": "Treten Sie zuerst dem Anruf bei und klicken Sie dann auf Starten."
+  },
+  "clickPage": {
+    "message": "Klicken Sie in die Seite der Besprechung und versuchen Sie es erneut."
+  }
+}

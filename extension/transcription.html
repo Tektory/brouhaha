@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title data-i18n="transcription"></title>
+    <link rel="icon" href="icon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="transcription.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="title"><h1 id="name"></h1></div>
+      <button id="rename" class="icon" data-icon="rename" data-i18n-title="rename" hidden></button>
+      <button id="download" class="icon" data-icon="download" data-i18n-title="download" hidden></button>
+    </header>
+    <p id="live" class="ok" data-i18n="live" hidden></p>
+    <dl id="metadata" class="block" hidden></dl>
+    <main id="text"></main>
+  </body>
+</html>

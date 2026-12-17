@@ -1,0 +1,329 @@
+{
+  "language": {
+    "message": "pl"
+  },
+  "description": {
+    "message": "Twoje spotkania w La Suite Meet, Google Meet i Jitsi Meet, transkrybowane lokalnie przez Murmure."
+  },
+  "meeting": {
+    "message": "Spotkanie $1"
+  },
+  "guestName": {
+    "message": "Transkrypcja ($1)"
+  },
+  "copy": {
+    "message": "Kopiuj"
+  },
+  "copied": {
+    "message": "Skopiowano"
+  },
+  "rename": {
+    "message": "Zmień nazwę"
+  },
+  "newName": {
+    "message": "Nowa nazwa"
+  },
+  "download": {
+    "message": "Pobierz"
+  },
+  "showLive": {
+    "message": "Pokaż tekst na żywo"
+  },
+  "showLiveButton": {
+    "message": "przycisk Pokaż tekst na żywo"
+  },
+  "stop": {
+    "message": "Zakończ"
+  },
+  "speaker": {
+    "message": "$1:"
+  },
+  "messageLaSuite": {
+    "message": "Dzień dobry, transkrybuję to spotkanie na prośbę $1. Transkrypcja odbywa się na komputerze tej osoby przy użyciu wolnego oprogramowania Murmure. Dźwięk nie jest przechowywany ani wysyłany do zewnętrznej usługi transkrypcji. Więcej o Murmure: $2"
+  },
+  "messageTab": {
+    "message": "Dzień dobry, transkrybuję to spotkanie. Transkrypcja odbywa się na moim komputerze przy użyciu wolnego oprogramowania Murmure ($1). Dźwięk nie jest przechowywany ani wysyłany do zewnętrznej usługi transkrypcji."
+  },
+  "reminder": {
+    "message": "Poinformuj uczestników i uzyskaj ich zgodę. Na czacie zostanie opublikowana wiadomość."
+  },
+  "notify": {
+    "message": "Brouhaha nie pojawia się na spotkaniu: to Ty musisz poinformować uczestników. Wiadomość do wklejenia na czacie:"
+  },
+  "consent": {
+    "message": "Uczestnicy zostali poinformowani i wyrazili zgodę"
+  },
+  "tagline": {
+    "message": "Twoje spotkania, transkrybowane przez Murmure"
+  },
+  "settings": {
+    "message": "Ustawienia"
+  },
+  "meetingTitle": {
+    "message": "Spotkanie"
+  },
+  "conversationInProgress": {
+    "message": "Trwająca rozmowa"
+  },
+  "start": {
+    "message": "Rozpocznij"
+  },
+  "transcriptions": {
+    "message": "Transkrypcje"
+  },
+  "keepOpen": {
+    "message": "Nie zamykaj tej karty ani Murmure do końca transkrypcji."
+  },
+  "instructions": {
+    "message": "Transkrypcję na żywo pokażesz przyciskiem "
+  },
+  "murmureReady": {
+    "message": "Murmure jest gotowe"
+  },
+  "murmureNotResponding": {
+    "message": "Murmure nie odpowiada"
+  },
+  "toTranscribe_one": {
+    "message": "$1 fragment do transkrypcji"
+  },
+  "toTranscribe_few": {
+    "message": "$1 fragmenty do transkrypcji"
+  },
+  "toTranscribe_many": {
+    "message": "$1 fragmentów do transkrypcji"
+  },
+  "toTranscribe_other": {
+    "message": "$1 fragmentu do transkrypcji"
+  },
+  "since": {
+    "message": "$1, od $2"
+  },
+  "showName": {
+    "message": "Pokaż „$1”"
+  },
+  "downloadName": {
+    "message": "Pobierz „$1”"
+  },
+  "deleteName": {
+    "message": "Usuń „$1”"
+  },
+  "confirmDelete": {
+    "message": "Usunąć „$1”?"
+  },
+  "noTranscriptions": {
+    "message": "Brak transkrypcji."
+  },
+  "saveFailed": {
+    "message": "Nie można zapisać: pobierz tekst przed zamknięciem."
+  },
+  "alreadyInProgress": {
+    "message": "W innej karcie trwa już transkrypcja."
+  },
+  "openMurmure": {
+    "message": "Otwórz Murmure i włącz Rozszerzenia > Lokalne API albo sprawdź port w ustawieniach."
+  },
+  "murmureNoLongerResponding": {
+    "message": "Murmure przestało odpowiadać. Transkrypcja zostanie wznowiona, gdy wróci."
+  },
+  "waitingRoom": {
+    "message": "W poczekalni: wpuść „$1” ze spotkania."
+  },
+  "connectingTab": {
+    "message": "Łączenie z kartą spotkania…"
+  },
+  "joiningMeeting": {
+    "message": "Dołączanie do spotkania…"
+  },
+  "stoppedBeforeStart": {
+    "message": "Transkrypcja zatrzymana przed rozpoczęciem."
+  },
+  "finished": {
+    "message": "Transkrypcja zakończona."
+  },
+  "lastSegments": {
+    "message": "$1 Trwa przetwarzanie ostatnich fragmentów…"
+  },
+  "howToTranscribe": {
+    "message": "Aby transkrybować, otwórz spotkanie Meet, kliknij ikonę Brouhaha, a potem Rozpocznij transkrypcję."
+  },
+  "startTranscription": {
+    "message": "Rozpocznij transkrypcję"
+  },
+  "starting": {
+    "message": "Uruchamianie…"
+  },
+  "noMeeting": {
+    "message": "Brak spotkania w tej karcie"
+  },
+  "openBrouhaha": {
+    "message": "Otwórz Brouhaha"
+  },
+  "configure": {
+    "message": "Skonfiguruj"
+  },
+  "settingsTitle": {
+    "message": "Ustawienia Brouhaha"
+  },
+  "welcome": {
+    "message": "Do wypełnienia raz, przed pierwszą transkrypcją."
+  },
+  "yourName": {
+    "message": "Twoje imię i nazwisko"
+  },
+  "displayedName": {
+    "message": "Twoja nazwa będzie wyświetlana jako $1"
+  },
+  "murmurePort": {
+    "message": "Port lokalnego API Murmure"
+  },
+  "portHint": {
+    "message": "W Murmure: Rozszerzenia > Lokalne API"
+  },
+  "credits": {
+    "message": "Podziękowania"
+  },
+  "murmureCredits": {
+    "message": "Transkrypcję wykonuje Murmure, wolne oprogramowanie stworzone przez @Kieirra."
+  },
+  "murmureGithub": {
+    "message": "Murmure na GitHubie"
+  },
+  "downloadMurmure": {
+    "message": "Pobierz Murmure"
+  },
+  "license": {
+    "message": "Brouhaha to wolne oprogramowanie, udostępnione na licencji MIT."
+  },
+  "sourceCode": {
+    "message": "Kod źródłowy na GitHubie"
+  },
+  "support": {
+    "message": "Wesprzyj mnie"
+  },
+  "test": {
+    "message": "Testuj"
+  },
+  "deleteAfterDays": {
+    "message": "Usuwaj transkrypcje po (dniach)"
+  },
+  "never": {
+    "message": "0: nigdy"
+  },
+  "deleteAll": {
+    "message": "Usuń wszystko"
+  },
+  "save": {
+    "message": "Zapisz"
+  },
+  "murmureResponding": {
+    "message": "Murmure odpowiada."
+  },
+  "murmureNotOnPort": {
+    "message": "Murmure nie odpowiada na tym porcie."
+  },
+  "nothingToDelete": {
+    "message": "Brak transkrypcji do usunięcia."
+  },
+  "confirmDeleteAll_one": {
+    "message": "Trwale usunąć $1 transkrypcję?"
+  },
+  "confirmDeleteAll_few": {
+    "message": "Trwale usunąć $1 transkrypcje?"
+  },
+  "confirmDeleteAll_many": {
+    "message": "Trwale usunąć $1 transkrypcji?"
+  },
+  "confirmDeleteAll_other": {
+    "message": "Trwale usunąć $1 transkrypcji?"
+  },
+  "deleted_one": {
+    "message": "Usunięto $1 transkrypcję."
+  },
+  "deleted_few": {
+    "message": "Usunięto $1 transkrypcje."
+  },
+  "deleted_many": {
+    "message": "Usunięto $1 transkrypcji."
+  },
+  "deleted_other": {
+    "message": "Usunięto $1 transkrypcji."
+  },
+  "settingsSaved": {
+    "message": "Ustawienia zapisane."
+  },
+  "transcription": {
+    "message": "Transkrypcja"
+  },
+  "live": {
+    "message": "Transkrypcja w toku, wyświetlana na żywo."
+  },
+  "noLongerExists": {
+    "message": "Ta transkrypcja już nie istnieje."
+  },
+  "date": {
+    "message": "Data"
+  },
+  "platform": {
+    "message": "Platforma"
+  },
+  "participants": {
+    "message": "Uczestnicy"
+  },
+  "field": {
+    "message": "$1: $2"
+  },
+  "when": {
+    "message": "$1, $2–$3"
+  },
+  "whenInProgress": {
+    "message": "$1, $2"
+  },
+  "notProofread": {
+    "message": "Automatyczna transkrypcja Murmure, bez korekty."
+  },
+  "notTranscribed": {
+    "message": "[nie przetranskrybowano]"
+  },
+  "participant": {
+    "message": "Uczestnik"
+  },
+  "someone": {
+    "message": "Ktoś"
+  },
+  "meetError": {
+    "message": "Meet zwrócił błąd $1."
+  },
+  "hostDenied": {
+    "message": "Gospodarz odmówił wstępu."
+  },
+  "stopped": {
+    "message": "Zatrzymano."
+  },
+  "connectionEnded": {
+    "message": "Połączenie ze spotkaniem zostało zakończone."
+  },
+  "everyoneLeft": {
+    "message": "Wszyscy uczestnicy wyszli."
+  },
+  "youLeft": {
+    "message": "Opuszczono spotkanie."
+  },
+  "meetingTabClosed": {
+    "message": "Karta spotkania została zamknięta."
+  },
+  "reloadTab": {
+    "message": "Odśwież kartę spotkania i dołącz do rozmowy. Potrzebne tylko raz, po udzieleniu dostępu."
+  },
+  "tabClosed": {
+    "message": "Karta spotkania została zamknięta lub odświeżona."
+  },
+  "callEnded": {
+    "message": "Rozmowa została zakończona."
+  },
+  "joinCallFirst": {
+    "message": "Najpierw dołącz do rozmowy, a potem kliknij Rozpocznij."
+  },
+  "clickPage": {
+    "message": "Kliknij w stronę spotkania i spróbuj ponownie."
+  }
+}

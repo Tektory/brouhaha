@@ -1,0 +1,61 @@
+{
+  "manifest_version": 3,
+  "name": "Brouhaha",
+  "version": "0.5.0",
+  "description": "__MSG_description__",
+  "default_locale": "en",
+  "author": "Tektory",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "brouhaha@tektory",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": [
+          "personallyIdentifyingInfo",
+          "personalCommunications"
+        ]
+      }
+    }
+  },
+  "permissions": [
+    "activeTab",
+    "storage",
+    "declarativeNetRequestWithHostAccess",
+    "scripting"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1/*"
+  ],
+  "optional_host_permissions": [
+    "https://*/*",
+    "http://*/*"
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["sources/capture.js"],
+      "matches": ["https://*/*", "http://*/*"]
+    }
+  ],
+  "icons": {
+    "48": "icon.svg",
+    "96": "icon.svg"
+  },
+  "action": {
+    "default_title": "Brouhaha",
+    "default_icon": "icon.svg",
+    "default_popup": "menu.html"
+  },
+  "background": {
+    "scripts": [
+      "background.js"
+    ],
+    "type": "module"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'none'"
+  },
+  "options_ui": {
+    "page": "settings.html",
+    "open_in_tab": true
+  }
+}

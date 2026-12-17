@@ -1,0 +1,72 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title data-i18n="settingsTitle"></title>
+    <link rel="icon" href="icon.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="settings.js"></script>
+  </head>
+  <body>
+    <header>
+      <img src="icon.svg" alt="" />
+      <div class="title">
+        <h1 data-i18n="settingsTitle"></h1>
+        <p id="welcome" data-i18n="welcome" hidden></p>
+      </div>
+    </header>
+    <form id="form">
+      <div class="block">
+        <div class="row">
+          <div>
+            <label for="name" data-i18n="yourName"></label>
+            <p id="preview"></p>
+          </div>
+          <input id="name" required maxlength="60" autocomplete="name" />
+        </div>
+        <div class="row">
+          <div>
+            <label for="port" data-i18n="murmurePort"></label>
+            <p data-i18n="portHint"></p>
+            <p id="testStatus" role="status"></p>
+          </div>
+          <input id="port" type="number" min="1024" max="65535" required />
+          <button id="test" type="button" data-i18n="test"></button>
+        </div>
+        <div class="row">
+          <div>
+            <label for="days" data-i18n="deleteAfterDays"></label>
+            <p data-i18n="never"></p>
+            <p id="deleteStatus" role="status"></p>
+          </div>
+          <input id="days" type="number" min="0" max="3650" required />
+          <button id="deleteAll" class="danger" type="button" data-icon="delete" data-i18n="deleteAll"></button>
+        </div>
+      </div>
+      <p><button class="primary" data-i18n="save"></button> <span id="status" role="status"></span></p>
+    </form>
+    <hr />
+    <div class="about">
+      <p id="license" data-i18n="license"></p>
+      <p>
+        <a href="https://github.com/Tektory/brouhaha" target="_blank" rel="noreferrer" data-i18n="sourceCode"></a>
+        ·
+        <a href="https://fr.tipeee.com/tektory" target="_blank" rel="noreferrer" data-i18n="support"></a>
+      </p>
+    </div>
+    <h2 data-i18n="credits"></h2>
+    <div class="block">
+      <div class="row">
+        <div>
+          <p data-i18n="murmureCredits"></p>
+          <p>
+            <a href="https://github.com/Kieirra/murmure" target="_blank" rel="noreferrer" data-i18n="murmureGithub"></a>
+            ·
+            <a href="https://github.com/Kieirra/murmure/releases/latest" target="_blank" rel="noreferrer" data-i18n="downloadMurmure"></a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

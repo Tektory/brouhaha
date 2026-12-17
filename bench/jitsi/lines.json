@@ -1,0 +1,10 @@
+[
+  {"voice": "Claire", "text": "Bonjour à tous, on commence par le budget de la semaine prochaine."},
+  {"voice": "Marc", "text": "Oui, j'ai reçu le devis du fournisseur ce matin."},
+  {"voice": "Léa", "text": "Est-ce qu'il comprend la livraison des fenêtres ?"},
+  {"voice": "Marc", "text": "Non, pas encore. Je relance le fournisseur demain matin, et je vous envoie un message dès que j'ai la réponse."},
+  {"voice": "Claire", "text": "D'accord, alors on en reparle jeudi."},
+  {"voice": "Léa", "text": "Très bien, je prépare le planning du chantier d'ici là."},
+  {"voice": "Claire", "text": "Parfait, merci à tous."},
+  {"voice": "Marc", "text": "Bonne journée, et à jeudi pour le point sur le chantier.", "together": true}
+]

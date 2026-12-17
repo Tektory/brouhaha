@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Brouhaha</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="menu.js"></script>
+  </head>
+  <body class="menu" hidden>
+    <div id="meeting" hidden>
+      <h3 id="room"></h3>
+      <p id="reminder" class="muted" data-i18n="reminder" hidden></p>
+      <div id="notify" hidden>
+        <p class="muted" data-i18n="notify"></p>
+        <blockquote id="message"></blockquote>
+        <button id="copy" data-icon="copy" data-i18n="copy"></button>
+        <label>
+          <input id="consent" type="checkbox" />
+          <span data-i18n="consent"></span>
+        </label>
+      </div>
+      <button id="start" class="primary" data-icon="start" data-i18n="startTranscription"></button>
+      <p id="startStatus" role="status"></p>
+    </div>
+    <div id="live" hidden>
+      <div class="row">
+        <svg id="wave" viewBox="0 0 128 128" aria-hidden="true">
+          <image href="icon.svg" width="128" height="128" />
+          <circle r="5" />
+        </svg>
+        <div class="wide">
+          <h3 id="name"></h3>
+          <p id="details"></p>
+        </div>
+      </div>
+      <p id="status" role="status"></p>
+      <div class="actions">
+        <button id="rename" class="icon" data-icon="rename" data-i18n-title="rename"></button>
+        <button id="follow" class="icon" data-icon="show" data-i18n-title="showLive"></button>
+        <button id="stop" class="primary" data-icon="stop" data-i18n="stop"></button>
+      </div>
+    </div>
+    <div id="elsewhere" hidden>
+      <p class="muted" data-i18n="noMeeting"></p>
+      <button id="open" data-i18n="openBrouhaha"></button>
+    </div>
+  </body>
+</html>

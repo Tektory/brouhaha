@@ -1,0 +1,311 @@
+{
+  "language": {
+    "message": "it"
+  },
+  "description": {
+    "message": "Le tue riunioni La Suite Meet, Google Meet e Jitsi Meet, trascritte in locale da Murmure."
+  },
+  "meeting": {
+    "message": "Riunione $1"
+  },
+  "guestName": {
+    "message": "Trascrizione ($1)"
+  },
+  "copy": {
+    "message": "Copia"
+  },
+  "copied": {
+    "message": "Copiato"
+  },
+  "rename": {
+    "message": "Rinomina"
+  },
+  "newName": {
+    "message": "Nuovo nome"
+  },
+  "download": {
+    "message": "Scarica"
+  },
+  "showLive": {
+    "message": "Mostra il testo in diretta"
+  },
+  "showLiveButton": {
+    "message": "il pulsante Mostra il testo in diretta"
+  },
+  "stop": {
+    "message": "Termina"
+  },
+  "speaker": {
+    "message": "$1:"
+  },
+  "messageLaSuite": {
+    "message": "Buongiorno, trascrivo questa riunione su richiesta di $1. La trascrizione avviene sul suo computer con il software libero Murmure. L'audio non viene conservato né inviato a un servizio di trascrizione esterno. Per saperne di più su Murmure: $2"
+  },
+  "messageTab": {
+    "message": "Buongiorno, trascrivo questa riunione. La trascrizione avviene sul mio computer con il software libero Murmure ($1). L'audio non viene conservato né inviato a un servizio di trascrizione esterno."
+  },
+  "reminder": {
+    "message": "Avvisa i partecipanti e ottieni il loro consenso. Verrà pubblicato un messaggio nella chat."
+  },
+  "notify": {
+    "message": "Brouhaha non compare nella riunione: tocca a te avvisare i partecipanti. Messaggio da incollare nella chat:"
+  },
+  "consent": {
+    "message": "Ho avvisato i partecipanti e ottenuto il loro consenso"
+  },
+  "tagline": {
+    "message": "Le tue riunioni, trascritte da Murmure"
+  },
+  "settings": {
+    "message": "Impostazioni"
+  },
+  "meetingTitle": {
+    "message": "Riunione"
+  },
+  "conversationInProgress": {
+    "message": "Conversazione in corso"
+  },
+  "start": {
+    "message": "Inizia"
+  },
+  "transcriptions": {
+    "message": "Trascrizioni"
+  },
+  "keepOpen": {
+    "message": "Tieni aperti questa scheda e Murmure fino alla fine della trascrizione."
+  },
+  "instructions": {
+    "message": "Mostra la trascrizione in tempo reale con "
+  },
+  "murmureReady": {
+    "message": "Murmure è pronto"
+  },
+  "murmureNotResponding": {
+    "message": "Murmure non risponde"
+  },
+  "toTranscribe_one": {
+    "message": "$1 segmento da trascrivere"
+  },
+  "toTranscribe_other": {
+    "message": "$1 segmenti da trascrivere"
+  },
+  "since": {
+    "message": "$1, dalle $2"
+  },
+  "showName": {
+    "message": "Mostra «$1»"
+  },
+  "downloadName": {
+    "message": "Scarica «$1»"
+  },
+  "deleteName": {
+    "message": "Elimina «$1»"
+  },
+  "confirmDelete": {
+    "message": "Eliminare «$1»?"
+  },
+  "noTranscriptions": {
+    "message": "Nessuna trascrizione."
+  },
+  "saveFailed": {
+    "message": "Salvataggio impossibile: scarica il testo prima di chiudere."
+  },
+  "alreadyInProgress": {
+    "message": "Una trascrizione è già in corso in un'altra scheda."
+  },
+  "openMurmure": {
+    "message": "Apri Murmure e attiva Estensioni > API locale, oppure verifica la porta nelle impostazioni."
+  },
+  "murmureNoLongerResponding": {
+    "message": "Murmure non risponde più. La trascrizione riprenderà al suo ritorno."
+  },
+  "waitingRoom": {
+    "message": "In sala d'attesa: ammetti «$1» dalla riunione."
+  },
+  "connectingTab": {
+    "message": "Connessione alla scheda della riunione…"
+  },
+  "joiningMeeting": {
+    "message": "Ingresso nella riunione…"
+  },
+  "stoppedBeforeStart": {
+    "message": "Trascrizione interrotta prima di iniziare."
+  },
+  "finished": {
+    "message": "Trascrizione terminata."
+  },
+  "lastSegments": {
+    "message": "$1 Ultimi segmenti in corso…"
+  },
+  "howToTranscribe": {
+    "message": "Per trascrivere, apri una riunione Meet, fai clic sull'icona di Brouhaha, poi su Avvia la trascrizione."
+  },
+  "startTranscription": {
+    "message": "Avvia la trascrizione"
+  },
+  "starting": {
+    "message": "Avvio…"
+  },
+  "noMeeting": {
+    "message": "Nessuna riunione in questa scheda"
+  },
+  "openBrouhaha": {
+    "message": "Apri Brouhaha"
+  },
+  "configure": {
+    "message": "Configura"
+  },
+  "settingsTitle": {
+    "message": "Impostazioni di Brouhaha"
+  },
+  "welcome": {
+    "message": "Da compilare una volta, prima della prima trascrizione."
+  },
+  "yourName": {
+    "message": "Il tuo nome"
+  },
+  "displayedName": {
+    "message": "Il tuo nome sarà mostrato come $1"
+  },
+  "murmurePort": {
+    "message": "Porta dell'API locale di Murmure"
+  },
+  "portHint": {
+    "message": "In Murmure: Estensioni > API locale"
+  },
+  "credits": {
+    "message": "Crediti"
+  },
+  "murmureCredits": {
+    "message": "La trascrizione è fatta da Murmure, software libero creato da @Kieirra."
+  },
+  "murmureGithub": {
+    "message": "Murmure su GitHub"
+  },
+  "downloadMurmure": {
+    "message": "Scarica Murmure"
+  },
+  "license": {
+    "message": "Brouhaha è software libero, distribuito con licenza MIT."
+  },
+  "sourceCode": {
+    "message": "Codice sorgente su GitHub"
+  },
+  "support": {
+    "message": "Sostienimi"
+  },
+  "test": {
+    "message": "Verifica"
+  },
+  "deleteAfterDays": {
+    "message": "Elimina le trascrizioni dopo (giorni)"
+  },
+  "never": {
+    "message": "0: mai"
+  },
+  "deleteAll": {
+    "message": "Elimina tutto"
+  },
+  "save": {
+    "message": "Salva"
+  },
+  "murmureResponding": {
+    "message": "Murmure risponde."
+  },
+  "murmureNotOnPort": {
+    "message": "Murmure non risponde su questa porta."
+  },
+  "nothingToDelete": {
+    "message": "Nessuna trascrizione da eliminare."
+  },
+  "confirmDeleteAll_one": {
+    "message": "Eliminare definitivamente $1 trascrizione?"
+  },
+  "confirmDeleteAll_other": {
+    "message": "Eliminare definitivamente $1 trascrizioni?"
+  },
+  "deleted_one": {
+    "message": "$1 trascrizione eliminata."
+  },
+  "deleted_other": {
+    "message": "$1 trascrizioni eliminate."
+  },
+  "settingsSaved": {
+    "message": "Impostazioni salvate."
+  },
+  "transcription": {
+    "message": "Trascrizione"
+  },
+  "live": {
+    "message": "Trascrizione in corso, mostrata in diretta."
+  },
+  "noLongerExists": {
+    "message": "Questa trascrizione non esiste più."
+  },
+  "date": {
+    "message": "Data"
+  },
+  "platform": {
+    "message": "Piattaforma"
+  },
+  "participants": {
+    "message": "Partecipanti"
+  },
+  "field": {
+    "message": "$1: $2"
+  },
+  "when": {
+    "message": "$1, dalle $2 alle $3"
+  },
+  "whenInProgress": {
+    "message": "$1, $2"
+  },
+  "notProofread": {
+    "message": "Trascrizione automatica di Murmure, non revisionata."
+  },
+  "notTranscribed": {
+    "message": "[non trascritto]"
+  },
+  "participant": {
+    "message": "Partecipante"
+  },
+  "someone": {
+    "message": "Qualcuno"
+  },
+  "meetError": {
+    "message": "Meet ha risposto con l'errore $1."
+  },
+  "hostDenied": {
+    "message": "L'organizzatore ha rifiutato l'ingresso."
+  },
+  "stopped": {
+    "message": "Interrotto."
+  },
+  "connectionEnded": {
+    "message": "La connessione alla riunione è terminata."
+  },
+  "everyoneLeft": {
+    "message": "Tutti i partecipanti sono usciti."
+  },
+  "youLeft": {
+    "message": "Sei uscito dalla riunione."
+  },
+  "meetingTabClosed": {
+    "message": "La scheda della riunione è stata chiusa."
+  },
+  "reloadTab": {
+    "message": "Ricarica la scheda della riunione e partecipa alla chiamata. Necessario una sola volta, dopo l'autorizzazione."
+  },
+  "tabClosed": {
+    "message": "La scheda della riunione è stata chiusa o ricaricata."
+  },
+  "callEnded": {
+    "message": "La chiamata è terminata."
+  },
+  "joinCallFirst": {
+    "message": "Partecipa prima alla chiamata, poi fai clic su Inizia."
+  },
+  "clickPage": {
+    "message": "Fai clic nella pagina della riunione, poi riprova."
+  }
+}
